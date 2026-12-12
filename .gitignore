@@ -1,0 +1,22 @@
+
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build output
+bin/
+obj/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+
+# Temporary files
+*.tmp
+*.log
+
+# Application logs
+**/logs/
